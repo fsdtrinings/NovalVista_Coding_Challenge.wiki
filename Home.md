@@ -17,12 +17,11 @@ consists
  Application has 4 users , stored in an ArrayList in file MyDatabaseConfiguration.java
  
  application has many bugs , which are as follows
- 1) application allows all users to login even after entering wrong password.
- 2) application does not allow users to view resource , even when they have been assigned with this role
- 
- as well as 
- 3) when user roles are null , even then User will get the message "Invalid User details or user not exist"
-  change this error message with relevant Exceptions
+  1. Application allows all users to login even after entering wrong password.
+  2. Application does not allow users to view resource , even when they have been assigned with this role
+  3. During entering user credentials , When user roles are null (case of user 3 "lee") , even then User will get the message 
+         _"Invalid User details or user not exist"_
+   replace this error message with relevant Exceptions
    such as 
     3.a) InvalidUserCerdentialsException
     3.b) RoleNotAssignedException
