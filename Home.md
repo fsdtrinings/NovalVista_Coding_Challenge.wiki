@@ -1,9 +1,11 @@
-Welcome to the NovalVista_Coding_Challenge 
+## _**Welcome to the NovalVista_Coding_Challenge **_
 
-### Under this application we've _**User & Resource**_ Entity
+_**This is the coding challenge , in which student have to identify and resolve the bug and throw two custom exceptions**_
 
-User entity is an object related to login user , whereas
-Resource entity is an information of file
+Under this application student will get two entities , User & Resource
+
+* User entity is an object related to login user , whereas
+* Resource entity is an information of file
 consists 
  String FileName
  string information ; // any random information 
