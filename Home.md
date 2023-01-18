@@ -22,6 +22,6 @@ consists
   3. During entering user credentials , When user roles are null (case of user 3 "lee") , even then User will get the message 
          _"Invalid User details or user not exist"_
    replace this error message with relevant Exceptions
-   such as 
+   such as
     3.a) InvalidUserCerdentialsException
     3.b) RoleNotAssignedException
