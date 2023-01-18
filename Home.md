@@ -12,6 +12,8 @@ consists
  and 
  int completion; // some completion status of the file
  
+_**code link**_
+[https://github.com/fsdtrinings/NovalVista_Coding_Challenge](https://github.com/fsdtrinings/NovalVista_Coding_Challenge)
  --------------------------------------------------------------
  
  Application has 4 users , stored in an ArrayList in file MyDatabaseConfiguration.java
